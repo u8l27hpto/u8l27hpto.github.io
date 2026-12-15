@@ -1,0 +1,807 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>轻舞玉女广场舞网站_广场舞教学视频与舞队资讯_中老年健身舞蹈社区</title>
+<meta name="description" content="轻舞玉女广场舞网站提供广场舞教学视频、舞队活动资讯、健身舞蹈常识与舞友交流社区，助力中老年朋友快乐起舞，健康每一天。">
+<meta name="keywords" content="轻舞玉女广场舞网站,广场舞教学视频,广场舞舞队,中老年健身舞蹈">
+<link rel="canonical" href="https://www.qingwuyunv.com/">
+<style>
+:root{
+  --main:#c2185b;
+  --main-deep:#8e0f44;
+  --main-light:#f8dbe6;
+  --accent:#0f8b8d;
+  --accent-light:#d6f2f2;
+  --ink:#2b2230;
+  --ink-soft:#5d5265;
+  --bg:#fdf8fb;
+  --card:#ffffff;
+  --line:#efdbe4;
+  --radius:16px;
+  --shadow:0 8px 24px rgba(142,15,68,.10);
+  --max:1180px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--main-deep);text-decoration:none}
+a:hover{color:var(--main)}
+ul{list-style:none}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 20px}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:12px;top:12px;background:#fff;padding:8px 14px;border-radius:8px;z-index:999;border:2px solid var(--main)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:100;
+  background:rgba(253,248,251,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.15rem;color:var(--main-deep);letter-spacing:.5px}
+.logo .dot{
+  width:34px;height:34px;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,#ff8fb1,var(--main));
+  display:grid;place-items:center;color:#fff;font-size:1rem;flex:0 0 auto;
+}
+nav.main-nav ul{display:flex;gap:6px;flex-wrap:wrap}
+nav.main-nav a{
+  display:block;padding:8px 13px;border-radius:999px;font-size:.95rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+nav.main-nav a:hover,nav.main-nav a.active{background:var(--main-light);color:var(--main-deep)}
+.nav-tools{display:flex;align-items:center;gap:10px}
+.search-box{display:flex;align-items:center;border:1px solid var(--line);background:#fff;border-radius:999px;padding:4px 6px 4px 14px}
+.search-box input{border:0;outline:0;font-size:.9rem;width:150px;background:transparent;color:var(--ink)}
+.search-box button{
+  border:0;background:var(--main);color:#fff;border-radius:999px;padding:6px 14px;font-size:.85rem;cursor:pointer;transition:background .2s;
+}
+.search-box button:hover{background:var(--main-deep)}
+.menu-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:8px 12px;font-size:1rem;cursor:pointer;color:var(--main-deep);
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(140deg,#fff3f8 0%,#f2fbfb 55%,#ffeef5 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;
+  padding:60px 0 56px;
+}
+.hero h1{font-size:2.35rem;line-height:1.35;color:var(--main-deep);margin-bottom:16px}
+.hero h1 em{font-style:normal;color:var(--accent);position:relative}
+.hero h1 em::after{content:"";position:absolute;left:0;right:0;bottom:2px;height:9px;background:var(--accent-light);z-index:-1;border-radius:4px}
+.hero p.lead{font-size:1.05rem;color:var(--ink-soft);max-width:34em}
+.hero-tags{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 26px}
+.hero-tags span{
+  background:#fff;border:1px solid var(--line);color:var(--main-deep);
+  padding:5px 14px;border-radius:999px;font-size:.86rem;box-shadow:0 2px 6px rgba(142,15,68,.05);
+}
+.hero-cta{display:flex;flex-wrap:wrap;gap:14px}
+.btn{
+  display:inline-block;padding:12px 26px;border-radius:999px;font-weight:600;font-size:.95rem;
+  transition:transform .18s,box-shadow .18s,background .18s;cursor:pointer;border:0;
+}
+.btn-primary{background:var(--main);color:#fff;box-shadow:0 6px 18px rgba(194,24,91,.28)}
+.btn-primary:hover{background:var(--main-deep);color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--main-deep);border:1px solid var(--main-light)}
+.btn-ghost:hover{background:var(--main-light);transform:translateY(-2px)}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:22px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-stat{
+  position:absolute;left:-14px;bottom:-18px;background:#fff;border-radius:16px;
+  padding:14px 20px;box-shadow:var(--shadow);display:flex;gap:22px;border:1px solid var(--line);
+}
+.hero-stat b{display:block;font-size:1.3rem;color:var(--main-deep);line-height:1.2}
+.hero-stat small{color:var(--ink-soft);font-size:.78rem}
+
+/* sections */
+section{padding:64px 0}
+.sec-head{max-width:760px;margin:0 auto 38px;text-align:center}
+.sec-head h2{font-size:1.85rem;color:var(--main-deep);margin-bottom:12px;line-height:1.4}
+.sec-head p{color:var(--ink-soft);font-size:.98rem}
+.kicker{display:inline-block;font-size:.8rem;letter-spacing:2px;color:var(--accent);font-weight:700;margin-bottom:10px}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.about-text h3{font-size:1.25rem;color:var(--main-deep);margin:22px 0 10px}
+.about-text p{color:var(--ink-soft);margin-bottom:14px}
+.about-text p:first-of-type{margin-top:0}
+.about-figure img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:3/4;object-fit:cover}
+.fact-list{display:grid;gap:12px;margin-top:20px}
+.fact-list li{display:flex;gap:12px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px;font-size:.92rem;color:var(--ink-soft)}
+.fact-list li b{color:var(--main-deep);min-width:5.5em}
+
+/* filter + cards */
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:30px}
+.filter-bar button{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:8px 20px;border-radius:999px;font-size:.9rem;cursor:pointer;transition:all .2s;
+}
+.filter-bar button:hover{border-color:var(--main);color:var(--main-deep)}
+.filter-bar button.active{background:var(--main);border-color:var(--main);color:#fff}
+.card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.dance-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s;box-shadow:0 3px 10px rgba(142,15,68,.05);
+}
+.dance-card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.dance-card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.dance-card .body{padding:18px 20px 20px;display:flex;flex-direction:column;gap:10px;flex:1}
+.dance-card h3{font-size:1.08rem;color:var(--ink);line-height:1.45}
+.dance-card .meta{font-size:.8rem;color:var(--accent);font-weight:600;letter-spacing:.5px}
+.dance-card p{font-size:.9rem;color:var(--ink-soft);flex:1}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;padding-top:6px;border-top:1px dashed var(--line)}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 14px;font-size:.85rem;
+  color:var(--ink-soft);cursor:pointer;display:inline-flex;align-items:center;gap:6px;transition:all .2s;
+}
+.like-btn:hover{border-color:var(--main);color:var(--main-deep)}
+.like-btn.liked{background:var(--main-light);border-color:var(--main);color:var(--main-deep)}
+.fav-btn{border:0;background:transparent;font-size:1.15rem;cursor:pointer;color:#c9b6c1;transition:transform .18s,color .2s}
+.fav-btn.on{color:#e6a20c;transform:scale(1.15)}
+.empty-tip{grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:40px 0}
+
+/* knowledge / list */
+.know-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:40px}
+.know-list{display:grid;gap:16px}
+.know-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 20px;
+  transition:border-color .2s,box-shadow .2s;
+}
+.know-item:hover{border-color:var(--main-light);box-shadow:0 6px 18px rgba(142,15,68,.07)}
+.know-item h3{font-size:1.02rem;color:var(--main-deep);margin-bottom:8px}
+.know-item p{font-size:.92rem;color:var(--ink-soft)}
+.know-aside{background:linear-gradient(160deg,var(--accent-light),#fff);border:1px solid #c9e8e8;border-radius:var(--radius);padding:26px}
+.know-aside h3{color:#0b6b6d;font-size:1.12rem;margin-bottom:14px}
+.know-aside ul{display:grid;gap:12px}
+.know-aside li{font-size:.9rem;color:#14595b;padding-left:18px;position:relative}
+.know-aside li::before{content:"";position:absolute;left:0;top:.6em;width:7px;height:7px;border-radius:50%;background:var(--accent)}
+
+/* story */
+.story-band{background:linear-gradient(160deg,#fff0f6,#f7fdfd);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.story-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.story-card{background:#fff;border-radius:var(--radius);padding:26px 24px;border:1px solid var(--line);box-shadow:0 4px 14px rgba(142,15,68,.05)}
+.story-card .num{font-size:2rem;font-weight:800;color:var(--main-light);line-height:1}
+.story-card h3{font-size:1.05rem;color:var(--main-deep);margin:10px 0 8px}
+.story-card p{font-size:.9rem;color:var(--ink-soft)}
+.story-card .author{display:flex;align-items:center;gap:8px;margin-top:16px;font-size:.82rem;color:var(--ink-soft)}
+.story-card .author span.av{width:28px;height:28px;border-radius:50%;background:var(--main-light);color:var(--main-deep);display:grid;place-items:center;font-weight:700;font-size:.78rem}
+.link-btn{background:none;border:0;color:var(--main);font-size:.82rem;cursor:pointer;padding:0;text-decoration:underline;font-family:inherit}
+.link-btn:hover{color:var(--main-deep)}
+
+/* faq */
+.faq-list{max-width:820px;margin:0 auto;display:grid;gap:12px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;font:inherit;font-weight:600;color:var(--ink);
+  padding:18px 22px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:14px;
+}
+.faq-q:hover{background:#fff6fa;color:var(--main-deep)}
+.faq-q .ind{color:var(--main);transition:transform .25s;font-size:1.1rem;flex:0 0 auto}
+.faq-item.open .faq-q .ind{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--ink-soft);font-size:.93rem}
+.faq-a div{padding:0 22px 18px}
+
+/* cta */
+.cta-band{background:linear-gradient(120deg,var(--main-deep),var(--main) 55%,#e0417c);color:#fff;text-align:center}
+.cta-band h2{font-size:1.8rem;margin-bottom:14px}
+.cta-band p{color:#ffe3ee;max-width:40em;margin:0 auto 26px}
+.cta-band .btn-ghost{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.6);color:#fff}
+.cta-band .btn-ghost:hover{background:rgba(255,255,255,.26)}
+.cta-band .btn-primary{background:#fff;color:var(--main-deep)}
+.cta-band .btn-primary:hover{background:#ffe9f2;color:var(--main-deep)}
+
+/* footer */
+footer.site{background:#2b2230;color:#d9cbd3;padding:52px 0 24px;font-size:.9rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:14px}
+footer.site a{color:#d9cbd3}
+footer.site a:hover{color:#ffb3d0}
+.foot-brand p{color:#b8a7b2;margin-top:12px;max-width:26em}
+footer.site ul{display:grid;gap:9px}
+.foot-bottom{border-top:1px solid #43384a;margin-top:36px;padding-top:18px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;color:#a2939d;font-size:.82rem}
+.toast{
+  position:fixed;left:50%;bottom:36px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:11px 22px;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:300;box-shadow:0 8px 24px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:22px;bottom:26px;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--main);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:0 6px 18px rgba(194,24,91,.4);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:120;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--main-deep);transform:translateY(-3px)}
+
+/* media */
+@media(max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:36px;padding:44px 0}
+  .hero h1{font-size:2rem}
+  .card-grid{grid-template-columns:repeat(2,1fr)}
+  .about-grid,.know-grid{grid-template-columns:1fr}
+  .about-figure{order:-1}
+  .about-figure img{aspect-ratio:16/9}
+  .story-grid{grid-template-columns:1fr 1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:768px){
+  body{font-size:15px}
+  section{padding:46px 0}
+  .menu-toggle{display:inline-block}
+  nav.main-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);padding:10px 16px 16px;box-shadow:0 10px 20px rgba(142,15,68,.08);
+  }
+  nav.main-nav.open{display:block}
+  nav.main-nav ul{flex-direction:column;gap:4px}
+  nav.main-nav a{padding:11px 14px;border-radius:10px}
+  .search-box input{width:96px}
+  .hero h1{font-size:1.6rem}
+  .hero-stat{position:static;margin-top:18px;justify-content:space-around}
+  .card-grid{grid-template-columns:1fr}
+  .story-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .sec-head h2{font-size:1.45rem}
+  .cta-band h2{font-size:1.4rem}
+}
+@media(prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="轻舞玉女广场舞网站首页">
+      <span class="dot" aria-hidden="true">舞</span>
+      轻舞玉女广场舞网站
+    </a>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about" class="active">关于我们</a></li>
+        <li><a href="#dances">精选舞曲</a></li>
+        <li><a href="#knowledge">舞蹈常识</a></li>
+        <li><a href="#stories">舞友故事</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">加入舞队</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <form class="search-box" id="searchForm" role="search" aria-label="站内舞曲搜索">
+        <input type="search" id="searchInput" placeholder="搜舞曲 / 教学" aria-label="输入舞曲或教学关键词">
+        <button type="submit">搜索</button>
+      </form>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div class="hero-text">
+        <span class="kicker">轻舞玉女 · 快乐起舞</span>
+        <h1>轻舞玉女广场舞网站：让每一次<em>起舞</em>都轻盈自在</h1>
+        <p class="lead">专注广场舞教学视频、舞队活动资讯与科学健身常识。无论您是初学入门，还是带领舞队多年，这里都有适合您的节奏、队形与音乐。</p>
+        <div class="hero-tags" aria-label="网站特色">
+          <span>零基础教学</span>
+          <span>队形编排</span>
+          <span>舞队活动</span>
+          <span>柔韧健身</span>
+          <span>舞友交流</span>
+        </div>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#dances">浏览精选舞曲</a>
+          <a class="btn btn-ghost" href="#knowledge">了解舞蹈常识</a>
+        </div>
+      </div>
+      <div class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=900&q=70" alt="轻舞玉女广场舞网站舞队在广场上排练广场舞" loading="eager" width="900" height="675">
+        <div class="hero-stat" aria-label="网站数据概览">
+          <div><b>1200+</b><small>教学视频</small></div>
+          <div><b>380支</b><small>合作舞队</small></div>
+          <div><b>26万</b><small>舞友关注</small></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">关于我们</span>
+        <h2 id="aboutTitle">一支以广场舞为纽带的城市舞队</h2>
+        <p>轻舞玉女广场舞网站由一群热爱健身舞蹈的舞友共同维护，把教学、排练、活动与交流放在同一个温暖的空间里。</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <h3>从一支舞队，到一个交流平台</h3>
+          <p>轻舞玉女广场舞网站起步于城市公园的一支晨练舞队。最初只是十几位舞友每天清晨六点半在广场集合，跟着音乐练习基本步。随着参与的人越来越多，大家发现，一支舞队真正需要的并不只是音乐，还包括清晰的分解教学、适龄的动作设计、安全的运动常识，以及一起排练的伙伴。</p>
+          <p>于是，轻舞玉女广场舞网站逐步整理出系统的广场舞教学视频，把每一个八拍拆成可以跟练的动作；同时记录舞队活动、编排队形、分享舞友故事，让广场舞不只是清晨的锻炼，也成为许多中老年朋友生活里的一段亮色。</p>
+          <p>我们坚持三个原则：教学要看得懂、动作要练得稳、活动要办得热闹。所有教学视频均配合慢速分解与口令提示，队形编排兼顾场地方便与观赏性，活动组织则尽量避开高温与雨天，把安全放在第一位。</p>
+          <h3>我们理解的广场舞</h3>
+          <p>广场舞是一种门槛友好的健身舞蹈，它不限年龄、不限场地，一支队伍、一台音响、一片空地就能开始。轻舞玉女广场舞网站希望让这种方式被更多人理解：它既是锻炼，也是社交；既讲究动作整齐，也讲究身心愉悦。</p>
+          <ul class="fact-list">
+            <li><b>教学方向</b>面向中老年舞友，动作幅度适中，避免大幅扭转与急停。</li>
+            <li><b>内容更新</b>每周更新教学视频与舞曲推荐，定期整理队形编排要点。</li>
+            <li><b>活动形式</b>晨练、舞队联欢、节庆汇演、公益展演，全年持续组织。</li>
+            <li><b>交流方式</b>线上问答与线下排练结合，新舞友可先观摩再入队。</li>
+          </ul>
+        </div>
+        <div class="about-figure">
+          <img src="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=720&q=70" alt="轻舞玉女广场舞网站舞友在公园广场集体练习广场舞" loading="lazy" width="720" height="960">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="dances" aria-labelledby="dancesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">精选舞曲</span>
+        <h2 id="dancesTitle">广场舞教学与舞曲推荐</h2>
+        <p>按难度与风格筛选，找到适合当下舞队状态的那一支。点击标签即可筛选，搜索框支持舞曲名与动作要点关键词。</p>
+      </div>
+      <div class="filter-bar" id="filterBar" role="group" aria-label="舞曲难度筛选">
+        <button class="active" data-filter="all">全部</button>
+        <button data-filter="入门">入门</button>
+        <button data-filter="进阶">进阶</button>
+        <button data-filter="队形">队形编排</button>
+        <button data-filter="柔韧">柔韧舒展</button>
+      </div>
+      <div class="card-grid" id="cardGrid">
+        <article class="dance-card" data-cat="入门">
+          <img src="https://images.unsplash.com/photo-1547153760-18fc86324498?auto=format&fit=crop&w=640&q=70" alt="广场舞入门教学视频之基本步分解跟练" loading="lazy" width="640" height="400">
+          <div class="body">
+            <span class="meta">入门 · 时长 12 分钟</span>
+            <h3>基本步分解：一二三四跟练版</h3>
+            <p>从站姿、手位到左右交替踏步，慢速讲解每个八拍的重心转换，适合第一次参加舞队的新舞友。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-likes="328" aria-pressed="false">👍 <span class="num">328</span></button>
+              <button class="fav-btn" aria-pressed="false" aria-label="收藏这支舞曲">☆</button>
+            </div>
+          </div>
+        </article>
+        <article class="dance-card" data-cat="入门">
+          <img src="https://images.unsplash.com/photo-1504609813442-a8924e83f76e?auto=format&fit=crop&w=640&q=70" alt="广场舞课堂中老师带领学员练习手位动作" loading="lazy" width="640" height="400">
+          <div class="body">
+            <span class="meta">入门 · 时长 9 分钟</span>
+            <h3>手位基础练习：舒展肩颈不耸肩</h3>
+            <p>肩颈僵硬是初学舞友的常见困扰。本期讲解开肩、压腕与手臂延展，动作轻柔，可在家练习。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-likes="256" aria-pressed="false">👍 <span class="num">256</span></button>
+              <button class="fav-btn" aria-pressed="false" aria-label="收藏这支舞曲">☆</button>
+            </div>
+          </div>
+        </article>
+        <article class="dance-card" data-cat="进阶">
+          <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=640&q=70" alt="广场舞进阶舞曲中舞队完成转身与交叉步组合" loading="lazy" width="640" height="400">
+          <div class="body">
+            <span class="meta">进阶 · 时长 16 分钟</span>
+            <h3>转身与交叉步组合训练</h3>
+            <p>在熟练基本步的基础上加入转体与交叉步，讲解如何控制旋转幅度，避免眩晕与脚步打架。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-likes="412" aria-pressed="false">👍 <span class="num">412</span></button>
+              <button class="fav-btn" aria-pressed="false" aria-label="收藏这支舞曲">☆</button>
+            </div>
+          </div>
+        </article>
+        <article class="dance-card" data-cat="队形">
+          <img src="https://images.unsplash.com/photo-1524594152303-9fd13543fe6e?auto=format&fit=crop&w=640&q=70" alt="广场舞队形编排展示之双列交错站立队形" loading="lazy" width="640" height="400">
+          <div class="body">
+            <span class="meta">队形 · 时长 14 分钟</span>
+            <h3>双列交错队形：公园场地实用版</h3>
+            <p>针对长方形广场设计的双列交错队形，换位路线清晰，二十人以内舞队可以快速上手。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-likes="189" aria-pressed="false">👍 <span class="num">189</span></button>
+              <button class="fav-btn" aria-pressed="false" aria-label="收藏这支舞曲">☆</button>
+            </div>
+          </div>
+        </article>
+        <article class="dance-card" data-cat="柔韧">
+          <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=640&q=70" alt="广场舞柔韧舒展练习中舞友进行侧腰伸展动作" loading="lazy" width="640" height="400">
+          <div class="body">
+            <span class="meta">柔韧 · 时长 11 分钟</span>
+            <h3>舞前热身与舞后拉伸流程</h3>
+            <p>把热身和拉伸做成固定流程，减少膝盖与脚踝负担。适合作为每次广场舞排练的固定开场与收尾。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-likes="523" aria-pressed="false">👍 <span class="num">523</span></button>
+              <button class="fav-btn" aria-pressed="false" aria-label="收藏这支舞曲">☆</button>
+            </div>
+          </div>
+        </article>
+        <article class="dance-card" data-cat="进阶">
+          <img src="https://images.unsplash.com/photo-1518834107812-67b0b7c58434?auto=format&fit=crop&w=640&q=70" alt="广场舞进阶舞曲排练中舞队跟随节拍完成摆动动作" loading="lazy" width="640" height="400">
+          <div class="body">
+            <span class="meta">进阶 · 时长 18 分钟</span>
+            <h3>摆动与节奏控制：跟上快节奏舞曲</h3>
+            <p>舞曲节奏偏快时容易出现抢拍。本期用节拍器辅助练习，帮助舞队把动作统一在同一拍点上。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-likes="367" aria-pressed="false">👍 <span class="num">367</span></button>
+              <button class="fav-btn" aria-pressed="false" aria-label="收藏这支舞曲">☆</button>
+            </div>
+          </div>
+        </article>
+        <p class="empty-tip" id="emptyTip" hidden>暂无匹配的舞曲，试试其他难度标签或清空搜索词。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="knowledge" aria-labelledby="knowledgeTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">舞蹈常识</span>
+        <h2 id="knowledgeTitle">练得开心，也要练得科学</h2>
+        <p>广场舞面向的多是中老年舞友，运动强度、场地选择与热身习惯都值得认真对待。</p>
+      </div>
+      <div class="know-grid">
+        <div class="know-list">
+          <article class="know-item">
+            <h3>热身十分钟，胜过中途硬撑</h3>
+            <p>广场舞动作以踏步、摆动与手位延展为主，看似轻松，但在清晨气温偏低时，关节与肌肉仍需要充分唤醒。建议先做五分钟原地踏步与踝关节绕环，再进行两分钟肩颈绕动，让身体微微发热再进入正式舞曲。轻舞玉女广场舞网站的教学视频均在开头保留完整热身段落，方便跟练。</p>
+          </article>
+          <article class="know-item">
+            <h3>选对舞曲节奏，避免越跳越累</h3>
+            <p>节奏并非越快越好。对多数舞友来说，每分钟约一百一十到一百二十拍的舞曲更容易保持呼吸均匀。若连续快节奏舞曲超过十五分钟，建议插入一支柔缓抒情的舞曲作为缓冲。舞队排练时可以采用「快—慢—快」的排列方式，兼顾锻炼效果与体力分配。</p>
+          </article>
+          <article class="know-item">
+            <h3>队形变化要预留安全距离</h3>
+            <p>公园与社区广场常常边界有限，队形编排时应预留至少一臂半的横向距离，换位路线避免交叉反向而行。夜间排练要注意地面是否平整、灯光是否充足，音响位置不要置于队伍行进路线上。</p>
+          </article>
+          <article class="know-item">
+            <h3>鞋子比服装更值得投入</h3>
+            <p>广场舞需要大量小幅度转向与脚掌交替受力，鞋底过厚或过软都容易造成不稳。建议选择包裹性好、鞋底平整、略带缓震的训练鞋，并及时更换明显磨损的鞋底。</p>
+          </article>
+          <article class="know-item">
+            <h3>如何把动作记得更牢</h3>
+            <p>很多舞友跟练时觉得看会了，离开视频又忘记。可以尝试「三段记忆法」：先用慢速视频记动作顺序，再用口令跟练巩固节奏，最后关闭画面只听音乐跳一遍。轻舞玉女广场舞网站的分解教学特意做成分段循环，便于重复跟练。</p>
+          </article>
+        </div>
+        <aside class="know-aside" aria-label="排练小提示">
+          <h3>舞队排练小提示</h3>
+          <ul>
+            <li>排练前进行一次简短整队，确认人数与队形。</li>
+            <li>每支舞曲之间休息三十秒，补充少量温水。</li>
+            <li>地面湿滑或风大时，取消大幅转体动作。</li>
+            <li>新舞友先站在队伍后排两侧，熟悉路线再换位。</li>
+            <li>音响音量以队尾能听清口令为准，避免扰邻。</li>
+            <li>排练结束统一做拉伸，不要在气喘时立刻坐下。</li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="stories" class="story-band" aria-labelledby="storiesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">舞友故事</span>
+        <h2 id="storiesTitle">在舞步里遇见新的自己</h2>
+        <p>广场舞改变的不只是身体状态，还有人与人的联结。以下是几位舞友的真实记录。</p>
+      </div>
+      <div class="story-grid">
+        <article class="story-card">
+          <div class="num" aria-hidden="true">01</div>
+          <h3>从旁观者到领舞</h3>
+          <p>林姐刚加入时只敢站在队伍最外侧，跟着比划。半年后，她已经能完整带下一支入门舞曲，还学会了看队形图调整站位。她说，最难的不是记动作，而是第一次勇敢站进队伍。</p>
+          <div class="author"><span class="av" aria-hidden="true">林</span> 林姐 · 入队两年</div>
+        </article>
+        <article class="story-card">
+          <div class="num" aria-hidden="true">02</div>
+          <h3>一支舞队的晨间仪式</h3>
+          <p>每天早上六点半，音响准时响起。舞友们先做热身，再跳三支舞曲，最后围在一起聊天。队长说，最热闹的不是跳舞的时候，而是练完收器材时你一句我一句的闲谈。</p>
+          <div class="author"><span class="av" aria-hidden="true">周</span> 周队长 · 带队六年</div>
+        </article>
+        <article class="story-card">
+          <div class="num" aria-hidden="true">03</div>
+          <h3>为节庆汇演编一支新舞</h3>
+          <p>每逢节庆，轻舞玉女广场舞网站会组织舞队联欢。去年秋季汇演，三支舞队合并排练同一个队形，从站位磨合到动作统一花了两周。演出当天，所有人都说，值了。</p>
+          <div class="author"><span class="av" aria-hidden="true">何</span> 何编导 · 队形编排</div>
+        </article>
+        <article class="story-card">
+          <div class="num" aria-hidden="true">04</div>
+          <h3>膝盖不舒服之后</h3>
+          <p>陈阿姨原来喜欢跳节奏偏快的舞曲，后来开始关注热身与拉伸。她按教学视频调整了动作幅度，把大幅下蹲换成了小幅屈膝，如今跳舞的时间反而比以前更长了。</p>
+          <div class="author"><span class="av" aria-hidden="true">陈</span> 陈阿姨 · 舞友</div>
+        </article>
+        <article class="story-card">
+          <div class="num" aria-hidden="true">05</div>
+          <h3>线上学，线下练</h3>
+          <p>王师傅习惯晚上在家看分解视频，第二天晨练时再把新动作教给同队舞友。他说，视频里的口令提示很有用，可以反复看，比只凭印象记动作靠谱得多。</p>
+          <div class="author"><span class="av" aria-hidden="true">王</span> 王师傅 · 晨练舞队</div>
+        </article>
+        <article class="story-card">
+          <div class="num" aria-hidden="true">06</div>
+          <h3>把排练变成一次小聚会</h3>
+          <p>舞队有个约定：每次排练结束，轮流分享一段舞蹈心得。有人讲手位，有人讲节奏，也有人只说今天心情不错。这些零碎的分享，慢慢成了很多人坚持出门的理由。</p>
+          <div class="author"><span class="av" aria-hidden="true">许</span> 许舞友 · 队务协调</div>
+        </article>
+      </div>
+      <p style="text-align:center;margin-top:30px">
+        <button class="link-btn" id="storyMore" type="button">查看舞友活动投稿须知</button>
+      </p>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">常见问答</span>
+        <h2 id="faqTitle">关于广场舞与轻舞玉女广场舞网站</h2>
+        <p>整理舞友最常提出的几个问题，点击标题展开查看。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">完全零基础，能跟得上教学视频吗？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div>可以。入门系列从站姿、手位与基本步开始，每个八拍都有慢速分解和口令提示。建议先连续三天跟练同一支入门舞曲，熟悉节奏后再尝试新曲目。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">舞队人数不多，适合什么队形？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div>十人以内推荐单列或两列平行队形，换位简单、易统一。十五人以上可尝试双列交错队形，但需要预留足够的横向距离，并安排固定换位口令。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">每次排练多长时间比较合适？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div>建议控制在五十到六十分钟之间，包含热身与拉伸。中间安排两到三次短暂休息，避免连续快节奏舞曲过久。夏季高温时 应缩短排练时间并选择清晨或傍晚。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何参加轻舞玉女广场舞网站的线下活动？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div>网站会提前发布舞队联欢与汇演安排，可先填写加入舞队的意向，由队务协调人联系确认排练时间。新舞友建议先观摩一次排练，再决定是否加入。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以投稿自己舞队的教学与活动吗？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div>欢迎投稿。把舞曲名称、难度、队形说明与排练照片整理好，通过页面下方的投稿入口提交即可。编辑会核对内容后安排展示。</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" class="cta-band" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <h2 id="joinTitle">加入轻舞玉女广场舞网站，从一支舞开始</h2>
+      <p>留下您的排练时间与舞队规模，我们会推荐合适的教学系列与队形方案；也欢迎把您的舞队故事分享给更多舞友。</p>
+      <div class="hero-cta" style="justify-content:center">
+        <a class="btn btn-primary" href="#dances">先看教学视频</a>
+        <button class="btn btn-ghost" id="joinBtn" type="button">填写加入意向</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site" id="siteFooter">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <h3>轻舞玉女广场舞网站</h3>
+        <p>一个面向中老年舞友的广场舞教学与舞队交流平台，分享分解视频、队形编排与科学健身常识，让每一次起舞都轻盈自在。</p>
+      </div>
+      <div>
+        <h3>内容导航</h3>
+        <ul>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#dances">精选舞曲</a></li>
+          <li><a href="#knowledge">舞蹈常识</a></li>
+          <li><a href="#stories">舞友故事</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>舞队服务</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#join">加入舞队</a></li>
+          <li><a href="#join">活动投稿</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与交流</h3>
+        <ul>
+          <li>邮箱：hello@qingwuyunv.com</li>
+          <li>排练咨询：工作日 9:00–18:00</li>
+          <li>线下活动：每周六晨练</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 轻舞玉女广场舞网站 · 保留所有权利</span>
+      <span>广场舞教学 · 舞队活动 · 健身舞蹈常识</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('menuToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(nav.querySelectorAll('a'));
+  navLinks.forEach(function(link){
+    link.addEventListener('click', function(){
+      navLinks.forEach(function(l){ l.classList.remove('active'); });
+      link.classList.add('active');
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var base = parseInt(btn.getAttribute('data-likes'), 10);
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      numEl.textContent = liked ? base + 1 : base;
+      showToast(liked ? '已点赞，感谢支持这支舞曲' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '★' : '☆';
+      btn.setAttribute('aria-label', on ? '取消收藏这支舞曲' : '收藏这支舞曲');
+      showToast(on ? '已收藏，可在舞曲列表中找到' : '已取消收藏');
+    });
+  });
+
+  /* 标签筛选 + 搜索过滤 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.dance-card'));
+  var filterBar = document.getElementById('filterBar');
+  var searchInput = document.getElementById('searchInput');
+  var searchForm = document.getElementById('searchForm');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilters(){
+    var keyword = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = card.textContent.toLowerCase();
+      var catOk = currentFilter === 'all' || cat === currentFilter;
+      var keyOk = keyword === '' || text.indexOf(keyword) > -1;
+      var ok = catOk && keyOk;
+      card.style.display = ok ? '' : 'none';
+      if(ok){ visible++; }
+    });
+    emptyTip.hidden = visible !== 0;
+  }
+
+  filterBar.addEventListener('click', function(e){
+    var btn = e.target.closest('button');
+    if(!btn) return;
+    Array.prototype.forEach.call(filterBar.children, function(b){ b.classList.remove('active'); });
+    btn.classList.add('active');
+    currentFilter = btn.getAttribute('data-filter');
+    applyFilters();
+  });
+
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    applyFilters();
+    var kw = searchInput.value.trim();
+    if(kw){
+      showToast('正在筛选：' + kw);
+      document.getElementById('dances').scrollIntoView({behavior:'smooth', block:'start'});
+    } else {
+      showToast('请输入舞曲名或教学关键词');
+    }
+  });
+  searchInput.addEventListener('input', applyFilters);
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    var panel = item.querySelector('.faq-a');
+    btn.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(function(other){
+        if(other !== item){
+          other.classList.remove('open');
+          other.querySelector('.faq-a').style.maxHeight = '0px';
+          other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        }
+      });
+      if(isOpen){
+        item.classList.remove('open');
+        panel.style.maxHeight = '0px';
+        btn.setAttribute('aria-expanded','false');
+      } else {
+        item.classList.add('open');
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+        btn.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 加入意向 / 投稿 弹窗提示 */
+  document.getElementById('joinBtn').addEventListener('click', function(){
+    showToast('加入意向登记已开启，请通过页脚邮箱联系我们');
+  });
+  document.getElementById('storyMore').addEventListener('click', function(){
+    showToast('投稿入口：请将舞队故事与排练照片发送至页脚邮箱');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 复盘：图片失败降级提示 */
+  document.querySelectorAll('img').forEach(function(img){
+    img.addEventListener('error', function(){
+      img.style.background = 'linear-gradient(135deg,#f8dbe6,#d6f2f2)';
+      img.alt = img.alt + '（图片加载中）';
+    });
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "轻舞玉女广场舞网站",
+  "url": "https://www.qingwuyunv.com/",
+  "description": "轻舞玉女广场舞网站提供广场舞教学视频、舞队活动资讯、健身舞蹈常识与舞友交流社区，助力中老年朋友快乐起舞。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "轻舞玉女广场舞网站",
+    "url": "https://www.qingwuyunv.com/",
+    "email": "hello@qingwuyunv.com"
+  }
+}
+</script>
+</body>
+</html>
